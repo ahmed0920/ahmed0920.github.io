@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#101820" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="description" content="Portfolio of Ahmed Taha — a front-end developer building fast, clear and detailed web experiences." />
+    <script>
+      (function () {
+        try {
+          var lang = localStorage.getItem('portfolio-lang');
+          if (lang !== 'ar' && lang !== 'en') lang = 'en';
+          var theme = localStorage.getItem('portfolio-theme') === 'light' ? 'light' : 'dark';
+          var motion = localStorage.getItem('portfolio-motion') === 'off' ? 'off' : 'on';
+          var root = document.documentElement;
+          root.lang = lang;
+          root.dir = lang === 'ar' ? 'rtl' : 'ltr';
+          root.dataset.theme = theme;
+          root.dataset.motion = motion;
+          var color = document.querySelector('meta[name="theme-color"]');
+          if (color) color.content = theme === 'light' ? '#f3f4f1' : '#101820';
+        } catch (error) {
+          /* storage may be disabled; defaults in the markup still apply */
+        }
+      })();
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Readex+Pro:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <title>Ahmed Taha — Front-end developer</title>
+    <script type="module" crossorigin src="/assets/index-Blom7_cD.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/style-B8HxRMxW.css">
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <div id="root"></div>
+  </body>
+</html>
